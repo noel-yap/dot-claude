@@ -6,9 +6,115 @@
       "Bash(cd \"${PWD}\")",
       "Bash(cd \"${PWD}/*\")",
       "Bash(dirname *)",
+      "Bash(gradle *)",
+      "Bash(./gradlew *)",
+      "Bash(gh auth status:*)",
+      "Bash(gh gist list:*)",
+      "Bash(gh gist view:*)",
+      "Bash(gh issue list:*)",
+      "Bash(gh issue status:*)",
+      "Bash(gh issue view:*)",
+      "Bash(gh label list:*)",
+      "Bash(gh pr checks:*)",
+      "Bash(gh pr diff:*)",
+      "Bash(gh pr list:*)",
+      "Bash(gh pr status:*)",
+      "Bash(gh pr view:*)",
+      "Bash(gh release list:*)",
+      "Bash(gh release view:*)",
+      "Bash(gh repo list:*)",
+      "Bash(gh repo view:*)",
+      "Bash(gh run list:*)",
+      "Bash(gh run view:*)",
+      "Bash(gh search:*)",
+      "Bash(gh status:*)",
+      "Bash(gh workflow list:*)",
+      "Bash(gh workflow view:*)",
+      "Bash(git fetch --tags:*)",
+      "Bash(git ls-remote --tags:*)",
       "Bash(git rev-parse --show-toplevel)",
+      "Bash(log show:*)",
       "Bash(ls *)",
-      "Bash(pwd)"
+      "Bash(pwd)",
+      "WebFetch(domain:github.com)"
+    ],
+    "defaultMode": "acceptEdits",
+    "blockReadsOutsideWorkingDirectories": false
+  },
+  "model": "sonnet",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/noel.yap/.git-ai/bin/git-ai checkpoint claude --hook-input stdin"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash /Users/noel.yap/.claude/hooks/direnv-bash.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/noel.yap/.git-ai/bin/git-ai checkpoint claude --hook-input stdin"
+          }
+        ]
+      }
+    ]
+  },
+  "enabledPlugins": {
+    "swe-plugin@redzone-ai-marketplace": true
+  },
+  "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": true,
+    "network": {
+      "allowedDomains": [
+        "pypi.org",
+        "registry.npmjs.org"
+      ]
+    },
+    "filesystem": {
+      "denyWrite": [
+        "/tmp/**",
+        "/private/tmp/**"
+      ],
+      "denyRead": [
+        "~/.ssh/**",
+        "~/.aws/**",
+        "~/.config/**",
+        "~/.kube/**",
+        "~/Library/Keychains/**",
+        "~/.zshrc",
+        "~/.bashrc",
+        "~/.npmrc",
+        "~/.env",
+        "/tmp/**",
+        "/private/tmp/**"
+      ],
+      "allowRead": [
+        "~/.bashrc",
+        "~/.config/gh"
+      ]
+    },
+    "excludedCommands": [
+      "gh",
+      "git fetch --tags:*",
+      "git ls-remote --tags:*",
+      "git worktree *"
     ]
   }
 }
