@@ -1,0 +1,141 @@
+settings.json
+  s_b224bdec07d71c::t_8cd8a41a83b4d1 38
+  s_b4e354a3b53d1e::t_27b5b7c9be157e 9-10
+  s_fccd7b1ea580d8::t_826424ef086fa9 14,16,18-20,22,26-28
+  s_e1009ad313e082::t_3b9f2255d58e82 109-110
+  s_ec3043d22dd3dc::t_04745cf1302e65 116-117
+  s_51e904f5e5fed9::t_009bd8f0d63546 92-106
+  s_6abf4fe6920e5a::t_bbef7e917e24ee 33-34
+  s_15a2a6212a533b::t_606995336ef7f1 36
+  s_bedc7da941c903::t_3dc242f5e74cf0 11-13,15,17,21,23-25,29-32
+  s_fbceac8bb30c19::t_1cb5738ae89029 84-85,88-89,111-112
+  s_6abf4fe6920e5a::t_3e20c12fa7308b 114-115
+  s_53d1c8cbaf9ae2::t_6eb09beeed6b2c 39
+  s_5c92a145cbde97::t_1a6b1ba7b3bd99 107-108
+  s_6abf4fe6920e5a::t_3d4a2c8439a8f1 86-87
+  s_5c92a145cbde97::t_3b2156b3af6f41 82
+  s_eea2665ad25d61::t_068c46a9dcc47a 47,49-51,53-54,58-67,69-71,73-74
+  s_eea2665ad25d61::t_b29bdd666e2d29 48
+  s_eea2665ad25d61::t_d1c2bdaa4e4d15 52
+  s_eea2665ad25d61::t_fe430403bf35cc 55-57
+  s_eea2665ad25d61::t_beb44487f8a97a 68
+  s_eea2665ad25d61::t_95cca1d709737d 72
+  s_eea2665ad25d61::t_8633d27ff0a77d 40-46,75-81,83,90-91,113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3019aaed74a6400459e39cc0d20ba9f18bf62d78",
+  "prompts": {},
+  "humans": {
+    "h_c58334d516af27": {
+      "author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_15a2a6212a533b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f97894b3-b50b-4656-83b9-0bf1f7a6069f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_51e904f5e5fed9": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "61f2b020-339b-407e-bbf8-0ac5b2e83c5f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_53d1c8cbaf9ae2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "30886a52-0a3c-4890-9fc2-b098633dcf17",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_5c92a145cbde97": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c7f16918-8e4c-4be7-8cda-0fc704bff7dc",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_6abf4fe6920e5a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bb787d95-744e-4099-8bad-c5bce528a98a",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_b224bdec07d71c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6290f4b8-9dc1-4d02-b8b0-fe875935bf56",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_b4e354a3b53d1e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83e3319f-25c1-447d-a661-a6f4035e92c3",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_bedc7da941c903": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c3c277fb-4ace-43a7-9f04-eedcfe05dcb8",
+        "model": "unknown"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_e1009ad313e082": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "68e36fd0-c01d-4f06-800b-7dffe88adbd6",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_ec3043d22dd3dc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bee01ae6-d5f9-488e-9415-63ae982bea51",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_eea2665ad25d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "050873cd-cdeb-4b0d-bb87-aa2bcb448f42",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_fbceac8bb30c19": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6bc26d91-2854-425f-81df-5590ca28b9b9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    },
+    "s_fccd7b1ea580d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4e6841a3-58a7-4b52-97b5-d49d3c1dd415",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  }
+}
