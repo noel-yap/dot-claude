@@ -1,0 +1,26 @@
+hooks/direnv-bash.sh
+  s_eea2665ad25d61::t_38899f0500a29d 1-8,13-21,23-25
+  s_eea2665ad25d61::t_aaaf3cbd406745 22
+  s_eea2665ad25d61::t_68c1fd734b4514 9-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f363a473a29434aac9bb74d235de3c80957a05cc",
+  "prompts": {},
+  "humans": {
+    "h_c58334d516af27": {
+      "author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_eea2665ad25d61": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "050873cd-cdeb-4b0d-bb87-aa2bcb448f42",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  }
+}
