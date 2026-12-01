@@ -1,0 +1,27 @@
+CLAUDE.md
+  s_59017324fea1b0::t_413fc6395d0f9d 1
+  s_59017324fea1b0::t_3b7a3e8d19fd3b 6
+  s_59017324fea1b0::t_ce3a9fa6a2a45b 5
+  s_59017324fea1b0::t_a8bd1577d1103e 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5eb33857f3c45d4cd16648202d7188a8b0cf6c68",
+  "prompts": {},
+  "humans": {
+    "h_c58334d516af27": {
+      "author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_59017324fea1b0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f982f512-ef4d-4ddf-badd-346cfeed43bb",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  }
+}
