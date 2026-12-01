@@ -1,0 +1,24 @@
+.claude/settings.json
+  s_b4e354a3b53d1e::t_30f5148335af41 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d086597b5de02122d086122496f0948b357471a3",
+  "prompts": {},
+  "humans": {
+    "h_c58334d516af27": {
+      "author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_b4e354a3b53d1e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83e3319f-25c1-447d-a661-a6f4035e92c3",
+        "model": "unknown"
+      },
+      "human_author": "Noel Yap <noel.yap+github.com@gmail.com>"
+    }
+  }
+}
